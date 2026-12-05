@@ -37,7 +37,7 @@ under Wine/Proton, but on a Windows system whose fullscreen window keeps its tit
 | | Universal patch (recommended) | 1-byte patch |
 |---|---|---|
 | Changes | 24 bytes at file offset `0x158395` | 1 byte at file offset `0x158393` |
-| Linux / Proton / Wine / Steam Deck | ✅ tested, hardware and software cursor | ✅ tested |
+| Linux / Proton / Wine | ✅ tested, hardware and software cursor | ✅ tested |
 | Windows | should work, not yet tested | only if your fullscreen window has no title bar |
 | Patcher option | `--universal` | (default) |
 
