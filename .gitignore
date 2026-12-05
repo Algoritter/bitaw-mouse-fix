@@ -1,0 +1,17 @@
+# Allowlist: ignore everything, then allow only the files that are safe to publish.
+# Anything new (exe copies, dumps, extracted game data) stays private unless it is added here.
+#
+# Never publish: backup/ (the game executable), bitaw.asm (full disassembly),
+# bitaw-headers.txt and bitaw-strings-fileoffset.txt (dumps of the exe). They contain
+# copyrighted game code.
+
+/*
+
+!/.gitignore
+!/LICENSE
+!/README.md
+!/NOTES.md
+!/UNIVERSAL-FIX.md
+!/GOG-report.md
+!/patch_bitaw.py
+!/fs_extract.py
