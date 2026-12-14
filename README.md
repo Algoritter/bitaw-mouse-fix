@@ -170,6 +170,10 @@ mkdir -p out
 python3 fs_extract.py "$GAME/data/system.fs" 'layout\\cursors\\Default\\res$' out
 ```
 
+## Credits
+
+Developed with the help of [Claude Code](https://claude.com/claude-code).
+
 ## License
 
 The patcher and documentation in this repository are released under the [MIT License](LICENSE).
